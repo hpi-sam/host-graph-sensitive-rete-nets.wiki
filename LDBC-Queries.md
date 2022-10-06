@@ -1,3 +1,7 @@
+## Metamodel
+
+![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/ldbc_snb_metamodel.png)
+
 ## Interactive 1
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_1.png)
