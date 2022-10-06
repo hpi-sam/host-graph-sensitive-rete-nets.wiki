@@ -2,6 +2,8 @@
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/ldbc_snb_metamodel.png)
 
+In addition, the classes Forum, Message, Organisation, Person, Place, Tag, and TagClass are subclasses of a class named "IdentifiedElement", which has no incoming or outgoing references and a single attribute of type ELong named "ID". This superclass has been omitted from the figure for readability reasons.
+
 ## Interactive 1
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_1.png)
