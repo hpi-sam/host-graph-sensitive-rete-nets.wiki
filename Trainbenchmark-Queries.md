@@ -1,1 +1,1 @@
-# 
+The schema/metamodel is available under [https://github.com/ftsrg/trainbenchmark/blob/master/docs/schema.md](https://github.com/ftsrg/trainbenchmark/blob/master/docs/schema.md).
