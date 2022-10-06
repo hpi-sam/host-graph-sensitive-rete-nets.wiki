@@ -1,5 +1,3 @@
-# Measurement Results
-
 [memory_all.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9209606/memory_all_0.pdf)
 
 [memory_periodic_all.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9209608/memory_periodic_all_0.pdf)
