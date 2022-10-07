@@ -52,13 +52,13 @@ In addition, the classes Forum, Message, Organisation, Person, Place, Tag, and T
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_12.png)
 
-## Interactive 3 NAC
+## Interactive 3 NGC
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_3_nac.png)
 
 NAC1 represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o1 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern). NAC2 similarly represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o2 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern).
 
-## Interactive 4 NAC
+## Interactive 4 NGC
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_4_nac.png)
 
