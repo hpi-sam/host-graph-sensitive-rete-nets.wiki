@@ -1,5 +1,7 @@
 ## Execution Time Totals
 
+[times_train_benchmark.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755348/times_train_benchmark.csv)
+
 [memory_ldbc_simple_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755337/memory_ldbc_simple_viatra_emulate_static_dynamic.csv)
 
 [times_ldbc_simple_dynamic_dynamic-1_dynamic-4_dynamic-8.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755342/times_ldbc_simple_dynamic_dynamic-1_dynamic-4_dynamic-8.csv)
@@ -21,8 +23,6 @@
 [times_ldbc_ngc_viatra_emulate_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755340/times_ldbc_ngc_viatra_emulate_dynamic.csv)
 
 [times_ldbc_ngc_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755341/times_ldbc_ngc_viatra_emulate_static_dynamic.csv)
-
-[times_train_benchmark.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755348/times_train_benchmark.csv)
 
 With the LDBC SNB, in some cases query execution did not complete (in particular with LDBC SNB query INTERACTIVE_3 and for VIATRA and EMULATE in the evolution scenario). In these cases, the total execution for replaying the log sequence up to the last point that was reached by all compared strategies is reported (hence different totals may be reported for the same strategy based on the strategies it is compared to).
 
