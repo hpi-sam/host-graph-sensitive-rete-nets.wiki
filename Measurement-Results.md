@@ -2,9 +2,9 @@
 
 [times_train_benchmark.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755348/times_train_benchmark.csv)
 
-[memory_ldbc_simple_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755337/memory_ldbc_simple_viatra_emulate_static_dynamic.csv)
-
 [times_ldbc_simple_dynamic_dynamic-1_dynamic-4_dynamic-8.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755342/times_ldbc_simple_dynamic_dynamic-1_dynamic-4_dynamic-8.csv)
+
+[memory_ldbc_simple_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755337/memory_ldbc_simple_viatra_emulate_static_dynamic.csv)
 
 [times_ldbc_simple_dynamic_periodic-100_periodic-10000_periodic-1000000.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755343/times_ldbc_simple_dynamic_periodic-100_periodic-10000_periodic-1000000.csv)
 
