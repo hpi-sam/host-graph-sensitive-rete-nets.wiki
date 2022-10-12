@@ -1,4 +1,4 @@
-## Execution Time Totals
+## Execution Time and Memory Consumption Totals
 
 [times_train_benchmark.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755348/times_train_benchmark.csv)
 
