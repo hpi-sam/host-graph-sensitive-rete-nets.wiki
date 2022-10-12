@@ -18,11 +18,11 @@
 
 [times_ldbc_evolution_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755339/times_ldbc_evolution_viatra_emulate_static_dynamic.csv)
 
-[memory_ldbc_evolution_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9763311/memory_ldbc_evolution_viatra_emulate_static_dynamic.csv)
+[memory_ldbc_evolution_viatra_emulate_static_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9763324/memory_ldbc_evolution_viatra_emulate_static_dynamic.csv)
 
 [times_ldbc_evolution_static_periodic-10000_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755338/times_ldbc_evolution_static_periodic-10000_dynamic.csv)
 
-[memory_ldbc_evolution_static_periodic-10000_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9763310/memory_ldbc_evolution_static_periodic-10000_dynamic.csv)
+[memory_ldbc_evolution_static_periodic-10000_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9763323/memory_ldbc_evolution_static_periodic-10000_dynamic.csv)
 
 [times_ldbc_ngc_viatra_emulate_dynamic.csv](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9755340/times_ldbc_ngc_viatra_emulate_dynamic.csv)
 
