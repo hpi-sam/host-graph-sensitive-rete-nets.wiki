@@ -45,22 +45,22 @@ With the LDBC SNB, in some cases query execution did not complete (in particular
 
 [trainbenchmark_raw.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9209612/trainbenchmark_raw.pdf)
 
-## Colored Plots
+## Larger, Colored Plots
 
-[memory_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766006/memory_0.pdf)
+![memory_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772186/memory_0.pdf)
 
-[memory_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766008/memory_all_0.pdf)
+[memory_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772187/memory_all_0.pdf)
 
-[memory_periodic_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766009/memory_periodic_all_0.pdf)
+[memory_periodic_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772188/memory_periodic_all_0.pdf)
 
-[time_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766010/time_0.pdf)
+[time_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772189/time_0.pdf)
 
-[time_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766011/time_all_0.pdf)
+[time_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772190/time_all_0.pdf)
 
-[time_k_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766012/time_k_0.pdf)
+[time_k_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772191/time_k_0.pdf)
 
-[time_ngc_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766013/time_ngc_0.pdf)
+[time_ngc_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772192/time_ngc_0.pdf)
 
-[time_periodic_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766014/time_periodic_0.pdf)
+[time_periodic_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772193/time_periodic_0.pdf)
 
-[time_periodic_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9766015/time_periodic_all_0.pdf)
+[time_periodic_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772194/time_periodic_all_0.pdf)
