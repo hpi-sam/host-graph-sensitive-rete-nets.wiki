@@ -47,7 +47,7 @@ With the LDBC SNB, in some cases query execution did not complete (in particular
 
 ## Larger, Colored Plots
 
-![memory_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772186/memory_0.pdf)
+[memory_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772186/memory_0.pdf)
 
 [memory_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772187/memory_all_0.pdf)
 
