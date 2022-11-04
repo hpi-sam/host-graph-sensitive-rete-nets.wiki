@@ -56,10 +56,16 @@ In addition, the classes Forum, Message, Organisation, Person, Place, Tag, and T
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_3_nac.png)
 
-NAC1 represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o1 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern). NAC2 similarly represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o2 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern).
+NAC1 represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o1 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern). NAC2 similarly represents a negated existential nested graph condition, the pattern of which comprises the nodes i1 and o2 (shared with the base pattern via partial morphism) as well as the edge in between (exclusive to the condition's pattern). NAC1 and NAC2 are connected via conjunction.
 
 ## Interactive 4 NGC
 
 ![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_4_nac.png)
 
 NAC represents a negated existential nested graph condition, the pattern of which comprises the nodes p1, m, and t (shared with the base pattern via partial morphism), the nodes k2, p3, and m2 (exclusive to the condition's pattern), as well as the edges in between (exclusive to the condition's pattern).
+
+## Interactive 4 NESTED
+
+![](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/blob/main/wiki/images/interactive_4_nested.png)
+
+NAC1 represents a negated existential nested graph condition, the pattern of which comprises the nodes p1, m, and t (shared with the base pattern via partial morphism), the nodes k2, p3, and m2 (exclusive to the condition's pattern), as well as the edges in between (exclusive to the condition's pattern). NAC2 represents a negated existential nested graph condition, the pattern of which comprises the node m (shared with the base pattern via partial morphism) and the node c (exclusive to the condition's pattern), as well as the edge in between (exclusive to the condition's pattern). NAC1.1 represents a negated existential nested graph condition nested into the condition for NAC1, the pattern of which comprises the node m2 (shared with the pattern of NAC1 via partial morphism), the node c2 (exclusive to the pattern of NAC1.1), as well as the edge in between (exclusive to the pattern of NAC1.1). NAC1 and NAC2 are connected via conjunction.
