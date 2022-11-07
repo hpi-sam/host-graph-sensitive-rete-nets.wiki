@@ -61,6 +61,8 @@ With the LDBC SNB, in some cases query execution did not complete (in particular
 
 [time_ngc_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772192/time_ngc_0.pdf)
 
+[time_nested_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9950539/time_nested_0.pdf)
+
 [time_periodic_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772193/time_periodic_0.pdf)
 
 [time_periodic_all_0.pdf](https://github.com/hpi-sam/host-graph-sensitive-rete-nets/files/9772194/time_periodic_all_0.pdf)
